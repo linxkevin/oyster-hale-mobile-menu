@@ -234,7 +234,6 @@ const DRINKS_MENU = [
     title: L("Wine", "ワイン", "와인", "葡萄酒"),
     items: [
       { name: L("Glass Wine", "グラスワイン", "글라스 와인", "杯装葡萄酒"), desc: L("Ask your server for today's by-the-glass pour.", "本日のグラスワインはスタッフにお尋ねください。", "오늘의 글라스 와인은 서버에게 문의해 주세요.", "请向服务员询问今日的杯装葡萄酒选择。"), priceTiers: [{ label: "", price: 9 }] },
-      { name: L("House Wine", "ハウスワイン", "하우스 와인", "招牌葡萄酒"), unit: L("white or red, glass", "白または赤、グラス", "화이트 또는 레드, 글라스", "白或红，杯装"), priceTiers: [{ label: "", price: 10 }] },
       { divider: L("White", "白ワイン", "화이트 와인", "白葡萄酒") },
       { name: "Oyster Bay Sauvignon Blanc", tags: ["New Zealand"], priceTiers: [{ label: "", price: 38 }] },
       { name: "Oyster Bay Chardonnay", tags: ["New Zealand"], priceTiers: [{ label: "", price: 38 }] },
