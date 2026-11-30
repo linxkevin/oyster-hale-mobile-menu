@@ -233,19 +233,22 @@ const DRINKS_MENU = [
     label: L("Wine", "ワイン", "와인", "葡萄酒"),
     title: L("Wine", "ワイン", "와인", "葡萄酒"),
     items: [
+      { name: L("Glass Wine", "グラスワイン", "글라스 와인", "杯装葡萄酒"), desc: L("Ask your server for today's by-the-glass pour.", "本日のグラスワインはスタッフにお尋ねください。", "오늘의 글라스 와인은 서버에게 문의해 주세요.", "请向服务员询问今日的杯装葡萄酒选择。"), priceTiers: [{ label: "", price: 9 }] },
+      { name: L("House Wine", "ハウスワイン", "하우스 와인", "招牌葡萄酒"), unit: L("white or red, glass", "白または赤、グラス", "화이트 또는 레드, 글라스", "白或红，杯装"), priceTiers: [{ label: "", price: 10 }] },
+      { divider: L("White", "白ワイン", "화이트 와인", "白葡萄酒") },
       { name: "Oyster Bay Sauvignon Blanc", tags: ["New Zealand"], priceTiers: [{ label: "", price: 38 }] },
       { name: "Oyster Bay Chardonnay", tags: ["New Zealand"], priceTiers: [{ label: "", price: 38 }] },
       { name: "Cataclysm Chardonnay", tags: ["Columbia Valley, WA"], priceTiers: [{ label: "", price: 38 }] },
       { name: "Matanzas Creek Sauvignon Blanc", tags: ["Sonoma, CA"], priceTiers: [{ label: "", price: 68 }] },
       { name: "Vionta Albari\u00f1o", tags: ["Rias Baixas, Spain"], priceTiers: [{ label: "", price: 70 }] },
       { name: "La Chablisienne Chablis", tags: ["France"], priceTiers: [{ label: "", price: 80 }] },
-      { name: L("Glass Wine", "グラスワイン", "글라스 와인", "杯装葡萄酒"), desc: L("Ask your server for today's by-the-glass pour.", "本日のグラスワインはスタッフにお尋ねください。", "오늘의 글라스 와인은 서버에게 문의해 주세요.", "请向服务员询问今日的杯装葡萄酒选择。"), priceTiers: [{ label: "", price: 9 }] },
+      { divider: L("Red", "赤ワイン", "레드 와인", "红葡萄酒") },
       { name: "Oyster Bay Pinot Noir", tags: ["New Zealand"], priceTiers: [{ label: "", price: 44 }] },
+      { divider: L("Champagne & Sparkling", "シャンパン / スパークリング", "샴페인 / 스파클링", "香槟 / 起泡酒") },
       { name: "Benvolio Prosecco Sparkling", tags: ["Italy"], priceTiers: [{ label: "", price: 42 }] },
       { name: "Chandon Brut", tags: ["Napa, CA"], priceTiers: [{ label: "", price: 62 }] },
       { name: "Mo\u00ebt & Chandon Champagne Brut Imp\u00e9rial", tags: ["France"], priceTiers: [{ label: "", price: 120 }] },
-      { name: "Veuve Clicquot Champagne Brut", tags: ["France"], priceTiers: [{ label: "", price: 128 }] },
-      { name: L("House Wine", "ハウスワイン", "하우스 와인", "招牌葡萄酒"), unit: L("white or red, glass", "白または赤、グラス", "화이트 또는 레드, 글라스", "白或红，杯装"), priceTiers: [{ label: "", price: 10 }] }
+      { name: "Veuve Clicquot Champagne Brut", tags: ["France"], priceTiers: [{ label: "", price: 128 }] }
     ]
   },
   {

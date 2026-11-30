@@ -116,7 +116,7 @@
     html += '<div class="cathead"><h2 class="serif">' + t(cat.title) + "</h2></div>";
     if (cat.subtitle) html += '<div class="catsub">' + t(cat.subtitle) + "</div>";
     if (cat.note) html += '<div class="catnote">' + t(cat.note) + "</div>";
-    html += '<div class="cards">' + cat.items.map(function (it) { return renderItem(menuId, cat, it); }).join("") + "</div>";
+    html += '<div class="cards">' + cat.items.map(function (it) { return it.divider ? '<div class="subdivider">' + t(it.divider) + '</div>' : renderItem(menuId, cat, it); }).join("") + "</div>";
     if (cat.footer) html += '<div class="catnote" style="margin-top:12px;">' + t(cat.footer) + "</div>";
     html += "</section>";
     return html;
