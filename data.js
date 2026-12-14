@@ -247,7 +247,10 @@ const DRINKS_MENU = [
       { name: "Benvolio Prosecco Sparkling", tags: ["Italy"], priceTiers: [{ label: "", price: 42 }] },
       { name: "Chandon Brut", tags: ["Napa, CA"], priceTiers: [{ label: "", price: 62 }] },
       { name: "Mo\u00ebt & Chandon Champagne Brut Imp\u00e9rial", tags: ["France"], priceTiers: [{ label: "", price: 120 }] },
-      { name: "Veuve Clicquot Champagne Brut", tags: ["France"], priceTiers: [{ label: "", price: 128 }] }
+      { name: "Veuve Clicquot Champagne Brut", tags: ["France"], priceTiers: [{ label: "", price: 128 }] },
+      { divider: L("Non-Alcoholic", "ノンアルコール", "논알코올", "无酒精") },
+      { name: "Butter Zero California Non-Alcoholic Sauvignon Blanc", priceTiers: [{ label: "", price: 36 }] },
+      { name: "Butter Zero California Non-Alcoholic Sparkling", priceTiers: [{ label: "", price: 42 }] }
     ]
   },
   {
